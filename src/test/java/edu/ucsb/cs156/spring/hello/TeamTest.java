@@ -68,6 +68,16 @@ public class TeamTest {
         assertEquals(t.equals(t3), false);
     }
 
+    @Test
+    public void test_HashCode() {
+        Team t = new Team("test");
+        t.addMember("a");
+        t.addMember("b");
+        t.addMember("c");
+        int result = t.hashCode();
+        int expectedResult = 3665107;
+        assertEquals(expectedResult, result);
+    }
    
     // TODO: Add additional tests as needed to get to 100% jacoco line coverage, and
     // 100% mutation coverage (all mutants timed out or killed)
