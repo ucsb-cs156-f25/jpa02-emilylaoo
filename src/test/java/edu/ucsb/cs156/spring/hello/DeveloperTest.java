@@ -42,12 +42,12 @@ public class DeveloperTest {
     @Test 
     public void getTeam_returns_team_with_correct_members() {
         Team t = Developer.getTeam();
-        assertTrue(t.getMembers().contains("DALIA"), "Team should contain Dalia S.");
-        assertTrue(t.getMembers().contains("EMILY"), "Team should contain Emily L.");
-        assertTrue(t.getMembers().contains("KRYSTELLE CAPILI"), "Team should contain Krystelle B.");
-        assertTrue(t.getMembers().contains("LUCY"), "Team should contain Lucy D.");
-        assertTrue(t.getMembers().contains("SRIYA"), "Team should contain Sriya V.");
-        assertTrue(t.getMembers().contains("VARSHA"), "Team should contain Varsha N.");
+        assertTrue(t.getMembers().contains("DALIA"), "Team should contain DAHLIA");
+        assertTrue(t.getMembers().contains("EMILY"), "Team should contain EMILY");
+        assertTrue(t.getMembers().contains("KRYSTELLE CAPILI"), "Team should contain KRYSTELLE CAPILI");
+        assertTrue(t.getMembers().contains("LUCY"), "Team should contain LUCY");
+        assertTrue(t.getMembers().contains("SRIYA"), "Team should contain SRIYA");
+        assertTrue(t.getMembers().contains("VARSHA"), "Team should contain VARSHA");
     }
 
     // TODO: Add additional tests as needed to get to 100% jacoco line coverage, and
