@@ -27,30 +27,45 @@ public class TeamTest {
     @Test
     public void test_Equals_Same_Object() {
         Team t = new Team("test-team");
-        assertEquals(true, t.equals(t));
+        assertEquals(t.equals(t), true);
     }
 
     @Test
     public void test_Equals_Different_Class() {
         Team t = new Team("test-team");
         String s = "some string";
-        assertEquals(false, t.equals(s));
+        assertEquals(t.equals(s), false);
     }
 
     @Test
     public void test_Diff_Objects_Same_Name_And_Members() { 
-        Team t = new Team("test", ["a", "b", "c"]);
-        Team t2 = new Team("test", ["a", "b", "c"]);
-        assertEquals(true, t.equals(t2));
+        Team t = new Team("test");
+        t.addMember("a");
+        t.addMember("b");
+        t.addMember("c");
+        Team t2 = new Team("test");
+        t2.addMember("a");
+        t2.addMember("b");
+        t2.addMember("c");
+        assertEquals(t.equals(t2), true);
     }
 
     @Test
     public void test_Diff_Objects_Diff_Name_AndOr_Members() { 
-        Team t = new Team("test", ["a", "b", "c"]);
-        Team t2 = new Team("test2", ["a", "b", "c"]);
-        Team t3 = new Team("test", ["d", "e", "f"]);
-        assertEquals(false, t.equals(t2));
-        assertEquals(false, t.equals(t3));
+        Team t = new Team("test");
+        t.addMember("a");
+        t.addMember("b");
+        t.addMember("c");
+        Team t2 = new Team("test2");
+        t2.addMember("a");
+        t2.addMember("b");
+        t2.addMember("c");
+        Team t3 = new Team("test");
+        t3.addMember("d");
+        t3.addMember("e");
+        t3.addMember("f");
+        assertEquals(t.equals(t2), false);
+        assertEquals(t.equals(t3), false);
     }
 
    
